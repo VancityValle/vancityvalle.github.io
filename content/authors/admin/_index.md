@@ -18,7 +18,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Recent Graduate
+role: Marketing Coordinator
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -157,4 +157,4 @@ skills:
 
 ## About Me
 
-Nathaneil Valle is a graduate from Simon Fraser University. His degree, Bachelor of Arts, Major in Political Science, examined the politics of Canada in both a Micro and Macro scale. His minor studied the affects of communications in everday life, cultural, and political contexts. With experience in writing, communications, event organization, coupled with almost a decade spent in a leadership role, he is willing to bring these strengths to diverse positions and workplaces in a Public Relations/Communications role or within government settings. 
+Nathaneil Valle is a graduate from Simon Fraser University. His degree, Bachelor of Arts, Major in Political Science, examined the politics of Canada in both a Micro and Macro scale. His minor studied the affects of communications in everday life, cultural, and political contexts. With professional experience in marketing, event faciliation, and design, Nathan is willing to bring these skills to any communications or marketing coordinator roles. With educational experience in politics, he is also willing to bring his skills to positions in governance and government relations. 
