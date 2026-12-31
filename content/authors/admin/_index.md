@@ -57,9 +57,9 @@ education:
       - Digital Policy in a Global Context
 
 work:
-  - position:: Marketing Coordinator
+  - position: Marketing Coordinator
     company_name: BEST Mobility
-    company_url: ''
+    company_url: 'https://www.best.bc.ca/'
     company_logo: ''
     date_start: 2026-05-01
     date_end: '2026-11-30'
@@ -72,8 +72,9 @@ work:
       - Managed department shared Google Drive of event photos and documents.
       - Evaluted outreach and event data using post-event surveys.
       - Over 90% of attendees were very to extremely satisfied in event delivery and facilitation.
+  - position: Grant Writer
     company_name: Black Arts Vancouver
-    company_url: 'https://www.best.bc.ca/'
+    company_url: ''
     company_logo: ''
     date_start: 2025-11-01
     date_end: '2025-12-01'
@@ -90,7 +91,7 @@ work:
     company_url: ''
     company_logo: ''
     date_start: 2022-05-01
-    date_end: ''
+    date_end: '2026-02-01'
     summary: |2-
       Responsibilities include:
       - Collaborate with a team of writers and producers to develop long-form content which enhances viewer understanding of family and community topics
