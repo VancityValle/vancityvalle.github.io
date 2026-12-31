@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download Resume
-        url: uploads/Nathan-Valle-Resume.pdf
+        url: uploads/Nathan Valle - Resume_2026 (CMNS).pdf
     design:
       css_class: dark
       background:
