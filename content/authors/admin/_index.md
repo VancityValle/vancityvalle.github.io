@@ -59,7 +59,6 @@ education:
 work:
   - position:: Marketing Coordinator
     company_name: BEST Mobility
-  - position: Grant Writer
     company_url: ''
     company_logo: ''
     date_start: 2026-05-01
@@ -74,7 +73,7 @@ work:
       - Evaluted outreach and event data using post-event surveys.
       - Over 90% of attendees were very to extremely satisfied in event delivery and facilitation.
     company_name: Black Arts Vancouver
-    company_url: ''
+    company_url: 'https://www.best.bc.ca/'
     company_logo: ''
     date_start: 2025-11-01
     date_end: '2025-12-01'
