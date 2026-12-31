@@ -98,7 +98,7 @@ work:
       - Spearhead creation of various marketing materials, ranging from Instagram reels and blog posts, to increase engagement and interaction
       - Act as production assistant in filming content by helping set up filming location, lighting, and take BTS photos for documentation
       - Assisted in the production of three video shoots by preparing filming locations and supporting post-production editing.
-  - position: Youth Coordinator
+  - position: Program Coordinator
     company_name: Iglesia Ni Cristo 
     company_url: ''
     company_logo: ''
