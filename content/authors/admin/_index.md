@@ -65,13 +65,13 @@ work:
     date_end: '2026-11-30'
     summary: |2-
       Responsibilities include:
-      - Planned, delivered, and faciliated eight (8) in-person workshops over two (2) months for approximately two hundred (200) seniors across events and excursions.
+      - Planned, delivered, and facilitated eight (8) in-person workshops over two (2) months for approximately two hundred (200) seniors across events and excursions.
       - Coordinated with community partners, non-profits, and third-party organizations to hold workshops and excursions
       - Assisted in the production of the monthly newsletter by writing and helping design promotional materials on Canva.
       - Tracked and maintained the content calendar in Google Sheets, tracking dates, locations, and attendance.
       - Managed department shared Google Drive of event photos and documents.
-      - Evaluted outreach and event data using post-event surveys.
-      - Over 90% of attendees were very to extremely satisfied in event delivery and facilitation.
+      - Evaluated outreach and event data using post-event surveys.
+      - Over 90% of attendees were very or extremely satisfied with event delivery and facilitation.
   - position: Grant Writer
     company_name: Black Arts Vancouver
     company_url: ''
